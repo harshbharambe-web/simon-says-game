@@ -38,5 +38,5 @@ Simon Says is a sequence memory game where the player repeats the sequence of co
 - Level progression and score display
 - Clean and simple DOM-based game logic
 
-## 📁 Files Included
+#
 
